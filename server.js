@@ -70,6 +70,7 @@ app.use(
     origin: [
       "http://localhost:3000",
       "https://task-managemant-fron-end.vercel.app",
+      "https://tmsf.vercel.app/auth/sign-in"
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
     credentials: true,
